@@ -1,0 +1,38 @@
+# OpenCV 소스 및 빌드 디렉토리
+opencv-*/
+opencv_contrib-*/
+*.zip
+
+# 빌드 산출물
+build/
+*.o
+*.a
+*.so
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 실행 파일
+*.out
+a.out
+```
+
+**② README.md**
+
+수업 기록 레포니까 환경 정보 박아두면 나중에 유용해:
+- OpenCV 버전 (4.12.0), 빌드 옵션 요약
+- ubuntu05 환경 (Ubuntu 버전, Qt 버전 등)
+- 디렉토리 구조 설명
+
+**③ 수업 코드 디렉토리 구조**
+
+ROS 수업 연계라면 이런 식으로 미리 잡아두면 깔끔해:
+```
+OpenCV/
+├── 01_basics/          # imread, imshow, 기본 연산
+├── 02_image_processing/ # 필터, 엣지, 모폴로지
+├── 03_video/           # VideoCapture, 웹캠
+├── 04_feature/         # SIFT, ORB, 매칭
+├── 05_ros_integration/ # ROS와 연동 예제
+└── README.md
